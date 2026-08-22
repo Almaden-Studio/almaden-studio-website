@@ -1,1 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almaden Studio</title>
+<meta name="description" content="Building the digital, commercial, and operational infrastructure businesses need to launch, enter new markets, and grow — from digital platforms and client systems to go-to-market initiatives and strategic ventures.">
+<link rel="canonical" href="https://almadenstudio.com">
 
+<meta property="og:site_name" content="Almaden Studio">
+<meta property="og:title" content="Almaden Studio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://almadenstudio.com">
+<meta property="og:description" content="Building the digital, commercial, and operational infrastructure businesses need to launch, enter new markets, and grow — from digital platforms and client systems to go-to-market initiatives and strategic ventures.">
+<meta property="og:image" content="https://almadenstudio.com/assets/images/studio-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/images/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink-warm:#1C0F0A;
+    --quicksilver:#C4C0B4;
+    --signal:#F2A65A;
+    --white:#FFFFFF;
+    --max:1180px;
+    --ease:cubic-bezier(.4,0,.2,1);
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--ink-warm);
+    color:var(--white);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    min-height:100svh;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important;}
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    padding:26px 0;
+  }
+  .nav-row{max-width:var(--max); margin:0 auto; padding:0 32px; display:flex; align-items:center;}
+  .brand{display:flex; align-items:center; gap:12px;}
+  .brand img{height:30px; width:auto; display:block;}
+  .brand .wordmark{font-size:14px; letter-spacing:.14em; color:var(--white);}
+  .brand .wordmark b{font-weight:800;}
+  .brand .wordmark span{font-weight:300; color:var(--signal);}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative; min-height:100svh;
+    display:flex; align-items:center; justify-content:center;
+    overflow:hidden; text-align:center;
+  }
+  .hero-bg{
+    position:absolute; inset:0;
+    background-color:var(--ink-warm);
+    background-image:url('assets/images/studio-hero.jpg');
+    background-image:image-set(url('assets/images/studio-hero.webp') type('image/webp'), url('assets/images/studio-hero.jpg') type('image/jpeg'));
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+  }
+  .hero-overlay{
+    position:absolute; inset:0;
+    background:rgba(28,14,10,0.68);
+  }
+  .hero-content{position:relative; z-index:2; max-width:760px; padding:0 32px;}
+  .eyebrow{
+    display:inline-block; font-size:12px; letter-spacing:.28em; text-transform:uppercase;
+    color:var(--quicksilver); margin-bottom:26px; font-weight:600;
+  }
+  h1.headline{
+    font-size:clamp(28px, 4.4vw, 46px);
+    line-height:1.22;
+    margin-bottom:26px;
+  }
+  h1.headline .light{font-weight:200;}
+  h1.headline .bold{font-weight:800;}
+  h1.headline .accent{font-weight:800; color:var(--signal);}
+  .hero-content p.desc{
+    font-size:16px; font-weight:300; color:var(--quicksilver);
+    line-height:1.75; margin-bottom:30px;
+  }
+  .soon{
+    font-size:13px; letter-spacing:.1em; text-transform:uppercase;
+    color:#B7A99C; font-weight:600;
+  }
+  .soon::before{
+    content:''; display:inline-block; width:6px; height:6px; border-radius:50%;
+    background:var(--signal); margin-right:10px; vertical-align:middle;
+  }
+
+  @media (max-width:600px){
+    h1.headline{font-size:clamp(24px,7vw,32px);}
+    .hero-content p.desc{font-size:14.5px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-row">
+    <a href="#" class="brand">
+      <span class="wordmark"><b>ALMADEN</b> <span>STUDIO</span></span>
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <span class="eyebrow">Almaden Studio</span>
+    <h1 class="headline">
+      <span class="light">Digital</span> <span class="light">&amp;</span> <span class="accent">Venture</span> <span class="bold">Development</span>
+    </h1>
+    <p class="desc">Building the digital, commercial, and operational infrastructure businesses need to launch, enter new markets, and grow — from digital platforms and client systems to go-to-market initiatives and strategic ventures.</p>
+    <span class="soon">Full site coming soon</span>
+  </div>
+</section>
+
+</body>
+</html>
